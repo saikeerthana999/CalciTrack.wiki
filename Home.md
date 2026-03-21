@@ -1,7 +1,11 @@
+<div align="center">
+
 ![CalciTrack Logo](https://raw.githubusercontent.com/saikeerthana999/CalciTrack/main/attached_assets/logo_(3)_1774049373069.png)
 
 # CalciTrack
 ### Redefining Early Cardiovascular Risk Detection
+
+*Doorstep Cardiac Screening & Specialist Referral — Engineered for South Asian Populations*
 
 *Doorstep Cardiac Screening & Specialist Referral — Engineered for South Asian Populations*
 
