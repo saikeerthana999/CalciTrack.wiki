@@ -1,3 +1,6 @@
+[← Back to Home](Home)
+
+---
 # CalciTrack
 ## Redefining Early Cardiovascular Risk Detection for South Asian Populations
 
@@ -383,6 +386,8 @@ That is not a hypothetical patient. That is the patient this tool was built for.
 7. IDF / WHO Asia-Pacific. Appropriate body-mass index for Asian populations. *Lancet.* 2004;363(9403):157–63.
 
 ---
+[← Back to Home](Home)
 
+---
 *CalciTrack — Invented by Sai Keerthana Cherukuri, MS4 Clinical Innovation Project*  
 *github.com/saikeerthana999/CalciTrack*
