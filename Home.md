@@ -1,6 +1,4 @@
-<div align="center">
-
-<img src="attached_assets/logo_(3)_1774049373069.png" width="220" alt="CalciTrack Logo"/>
+![CalciTrack Logo](https://raw.githubusercontent.com/saikeerthana999/CalciTrack/main/attached_assets/logo_(3)_1774049373069.png)
 
 # CalciTrack
 ### Redefining Early Cardiovascular Risk Detection
